@@ -1,37 +1,37 @@
 <div align=center>
-<sub> best viewed on pc. </sub>
-
-<img src=https://file.garden/aoZX68bH5m5bEQ7X/bath1 width="150px"> <img src=https://file.garden/aoZX68bH5m5bEQ7X/bath2 width="150px"> <img src=https://file.garden/aoZX68bH5m5bEQ7X/bath3 width="150px">
-
 <table>
   <tr>
+    <th width="50%"</th>
+      <sup>ac; astrovvitch</sup>
+      
+  <img src=https://file.garden/aoZX68bH5m5bEQ7X/akfanart>
   <td>
    <div align=center> 
+<h3>studio | he/him | 17</h3>
+     
+<sub>hi this profile is a wip . . .</sub>
+
+  **info:** <sub>man of many names ,, feel free to just refer to me by my handle / <ins>***studio***</ins>. my main name is **friday**. any other titles are from <ins>close friends</ins>.</sub>
+
+  **byi:** <sub>i'm a bit avoidant, and might seem a bit odd. though i reassure to all i have good intentions!! i consider myself a very plain and normal guy. \*insert stock image\*</sub>
+
+  **dni:** <sub>basic dni, i avoid/block those as i choose. i prefer to not participate in ship/other media discourse, but if you enjoy any controversial/taboo-like medias, i suggest not interacting.</sub>
+
+  <sub>15↓ and 20↑ **iwc**.</sub>
+
+  ___
+
+  **pt specific:** <sub>*c+h* freely, anytime - i'm usually offtab, so if you actually want to chat, w2i. pub-chat is occasionally disabled.</sub>
+
+  <sub>i'm usually at the bakery, roblox/multifandom, mcyt area.. feel free to say hi.</sub>
+
+  ___
+
+  links are a wip.
   
-  **0¹**
-<sub>⠀  ⠀Friday / Atlas.⠀ ⠀ ⠀He/Him.⠀ ⠀ ⠀*7*teen.⠀ ⠀ ⠀Interact with **Care** 24/7.
-
-  **0²**
-<sub> ⠀ ⠀ ⠀[ata](https://friday.atabook.org) ⠀ ⠀ ⠀[free robux](https://helpourpeople.carrd.co)</sub>
-
-**0³**
-<sub> ⠀ ⠀ ⠀**C+H** always encouraged.⠀ ⠀ ⠀Whisper 2 Interact.⠀ ⠀ ⠀Semi-Active.
+  <sub>[lastfm](https://www.last.fm/user/fishtalker)</sub>
   </div>
   </td>
   </tr>
 </table>
-</div>
-
-<div align=center>
-  <details>
-    <summary>ponytown info</summary>
-
-feel free to interact whenever + i'm almost always on ponytown to socialize.
-
-basic dni, i prefer if 14 and under and over 21 wouldn't interact.
-
-fandoms vary within animangas, roblox, minecraft, etc. + just ask.
-
-my spinterest is ultrakill, but i don't talk about my interests much in general.
-  </details>
 </div>
