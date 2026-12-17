@@ -5,7 +5,7 @@
     <th width="50%"</th>
       <sup>ac; astrovvitch</sup>
       
-  <img src=https://file.garden/aoZX68bH5m5bEQ7X/akfanart>
+  <img src=https://file.garden/aoZX68bH5m5bEQ7X/jtoddastrovvitch>
   <td>
    <div align=center> 
 <h3>studio | he/him | 17</h3>
