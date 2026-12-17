@@ -1,4 +1,5 @@
 <div align=center>
+  <sub>better viewed on pc/landscape mode.</sub>
 <table>
   <tr>
     <th width="50%"</th>
