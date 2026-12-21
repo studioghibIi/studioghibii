@@ -13,7 +13,9 @@
   
   He/Himㅤㅤㅤㅤㅤㅤ17ㅤㅤㅤㅤㅤㅤ𐂯ㅤㅤㅤㅤㅤㅤ⋆˚࿔ㅤㅤㅤㅤㅤㅤ(..◜ᴗ◝..)ㅤㅤㅤㅤㅤㅤC+H 24/7.ㅤㅤㅤㅤㅤㅤW2I Always.
 
-![](https://file.garden/aoZX68bH5m5bEQ7X/titles4.gif)
+<a href=https://rentry.co/fridays>
+<img src=https://file.garden/aoZX68bH5m5bEQ7X/titles4.gif width=175px>
+</a>
 </div>
   </td>
   </tr>
