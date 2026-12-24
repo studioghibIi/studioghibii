@@ -3,7 +3,9 @@
 <table>
   <tr>
     <td>
+      <a href=https://pronouns.cc/@friday>
 <img src="https://file.garden/aoZX68bH5m5bEQ7X/ak6" align="left" width="195" alt="arkhamknightgif">
+      </a>
   ㅤㅤㅤㅤㅤㅤ
 
   ㅤㅤㅤㅤㅤㅤ
